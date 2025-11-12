@@ -1,0 +1,29 @@
+# Ignorar tudo por padrão
+*
+
+# --- Manter apenas os arquivos e pastas que você quer visíveis ---
+!README.md
+!.gitignore
+!icon.png
+!Visual/
+!dist/
+
+# --- Dentro dessas pastas, manter todos os arquivos ---
+!Visual/**
+!dist/**
+
+# --- Ignorar pastas e arquivos de build e código ---
+build/
+__pycache__/
+venv/
+*.py
+*.spec
+*.txt
+*.log
+*.pkl
+*.tmp
+*.bak
+
+# --- Ignorar arquivos temporários e de sistema ---
+.DS_Store
+Thumbs.db
